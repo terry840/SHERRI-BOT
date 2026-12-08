@@ -1,0 +1,12 @@
+{
+  "name": "sherri-admin-welcome-bot",
+  "version": "1.0.0",
+  "description": "SHERRI Telegram admin and welcome bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
